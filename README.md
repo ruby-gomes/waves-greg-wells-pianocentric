@@ -69,3 +69,4 @@ Yes. The mic and room controls let you balance the dry close signal against the 
 Waves and Greg Wells Pianocentric are trademarks of Waves Inc. This page is an unofficial guide and is not affiliated with or endorsed by Waves.
 
 <!-- m:217f825baa -->
+
